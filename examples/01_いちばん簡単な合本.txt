@@ -1,0 +1,7 @@
+# いちばん簡単な合本の例です。
+# 作品のURLを1行に1つずつ書くだけで、1冊の本になります。
+# 本のタイトルは、最初の作品のタイトル（この例では「羅生門」）になります。
+
+https://www.aozora.gr.jp/cards/000879/card127.html
+https://www.aozora.gr.jp/cards/000879/card42.html
+https://www.aozora.gr.jp/cards/000879/card92.html

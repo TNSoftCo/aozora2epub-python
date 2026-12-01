@@ -1,0 +1,14 @@
+/*.epub
+/*.azw3
+/*.mobi
+/*.jpeg
+/*.jpg
+*.part
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+*~

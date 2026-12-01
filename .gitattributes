@@ -1,0 +1,9 @@
+# Windows のバッチファイルは CRLF でないと正しく動かないことがある
+*.bat text eol=crlf
+# レシピの例は Windows のメモ帳で開くことを想定
+examples/*.txt text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.epub binary

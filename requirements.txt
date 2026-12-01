@@ -1,0 +1,2 @@
+beautifulsoup4>=4.9
+pillow        # 任意: 表紙の自動生成に使用
